@@ -1,0 +1,215 @@
+{
+  "dataset": "synthetic-enterprise-ops-sample",
+  "version": "1.0.0",
+  "synthetic": true,
+  "tables": {
+    "teams": {
+      "row_count": 8,
+      "columns": [
+        "team_id",
+        "team_name",
+        "department",
+        "cost_center",
+        "primary_system"
+      ]
+    },
+    "employees": {
+      "row_count": 30,
+      "columns": [
+        "employee_id",
+        "full_name_synthetic",
+        "department",
+        "team_id",
+        "role_title",
+        "manager_id",
+        "location",
+        "seniority_band",
+        "employment_status"
+      ]
+    },
+    "services": {
+      "row_count": 8,
+      "columns": [
+        "service_id",
+        "service_name",
+        "service_domain",
+        "owner_team_id",
+        "criticality_tier",
+        "customer_visible_flag"
+      ]
+    },
+    "accounts": {
+      "row_count": 12,
+      "columns": [
+        "account_id",
+        "account_name_synthetic",
+        "industry",
+        "segment",
+        "arr_band",
+        "renewal_quarter",
+        "success_owner_id"
+      ]
+    },
+    "projects": {
+      "row_count": 14,
+      "columns": [
+        "project_id",
+        "project_name",
+        "project_type",
+        "owner_team_id",
+        "linked_account_id",
+        "linked_service_id",
+        "status",
+        "priority",
+        "target_end_date"
+      ]
+    },
+    "support_tickets": {
+      "row_count": 30,
+      "columns": [
+        "ticket_id",
+        "account_id",
+        "service_id",
+        "opened_date",
+        "severity",
+        "status",
+        "summary",
+        "linked_thread_id",
+        "linked_task_id"
+      ]
+    },
+    "slack_threads": {
+      "row_count": 30,
+      "columns": [
+        "thread_id",
+        "channel_name",
+        "account_id",
+        "ticket_id",
+        "message_count",
+        "sentiment",
+        "latest_summary"
+      ]
+    },
+    "jira_tasks": {
+      "row_count": 30,
+      "columns": [
+        "task_id",
+        "project_id",
+        "linked_ticket_id",
+        "owner_team_id",
+        "service_id",
+        "status",
+        "priority",
+        "title",
+        "due_date"
+      ]
+    },
+    "pull_requests": {
+      "row_count": 20,
+      "columns": [
+        "pr_id",
+        "task_id",
+        "service_id",
+        "repository",
+        "status",
+        "risk_level",
+        "summary"
+      ]
+    },
+    "deployments": {
+      "row_count": 16,
+      "columns": [
+        "deployment_id",
+        "service_id",
+        "pr_id",
+        "environment",
+        "status",
+        "deployed_at"
+      ]
+    },
+    "incidents": {
+      "row_count": 8,
+      "columns": [
+        "incident_id",
+        "service_id",
+        "account_id",
+        "ticket_id",
+        "severity",
+        "status",
+        "started_at",
+        "customer_visible_flag",
+        "postmortem_required"
+      ]
+    },
+    "account_health_daily": {
+      "row_count": 36,
+      "columns": [
+        "health_id",
+        "snapshot_date",
+        "account_id",
+        "health_score",
+        "open_ticket_count",
+        "incident_count_30d",
+        "renewal_risk"
+      ]
+    },
+    "metric_definitions": {
+      "row_count": 5,
+      "columns": [
+        "metric_name",
+        "description",
+        "grain"
+      ]
+    },
+    "dashboard_suggestions": {
+      "row_count": 3,
+      "columns": [
+        "dashboard_name",
+        "primary_tables",
+        "question_answered"
+      ]
+    }
+  },
+  "joins": [
+    {
+      "from": "support_tickets.account_id",
+      "to": "accounts.account_id"
+    },
+    {
+      "from": "support_tickets.service_id",
+      "to": "services.service_id"
+    },
+    {
+      "from": "support_tickets.linked_thread_id",
+      "to": "slack_threads.thread_id"
+    },
+    {
+      "from": "support_tickets.linked_task_id",
+      "to": "jira_tasks.task_id"
+    },
+    {
+      "from": "jira_tasks.project_id",
+      "to": "projects.project_id"
+    },
+    {
+      "from": "jira_tasks.service_id",
+      "to": "services.service_id"
+    },
+    {
+      "from": "pull_requests.task_id",
+      "to": "jira_tasks.task_id"
+    },
+    {
+      "from": "deployments.pr_id",
+      "to": "pull_requests.pr_id"
+    },
+    {
+      "from": "incidents.ticket_id",
+      "to": "support_tickets.ticket_id"
+    },
+    {
+      "from": "account_health_daily.account_id",
+      "to": "accounts.account_id"
+    }
+  ]
+}

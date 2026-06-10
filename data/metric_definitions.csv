@@ -1,0 +1,6 @@
+metric_name,description,grain
+open_escalations,Open support tickets with high or critical severity.,account
+customer_visible_incidents,Incidents affecting customer-visible services.,service
+blocked_follow_up_tasks,Incident or support follow-up tasks currently blocked.,team
+account_health_score,"Synthetic health score combining support, incident, and renewal signals.",account_day
+deployment_rollback_rate,Share of deployments marked rolled back.,service

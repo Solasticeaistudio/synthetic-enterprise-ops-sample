@@ -1,0 +1,18 @@
+{
+  "dataset": "synthetic-enterprise-ops-sample",
+  "version": "1.0.0",
+  "generated_at": "2026-06-10T00:00:00Z",
+  "synthetic_data": true,
+  "table_count": 14,
+  "event_count": 60,
+  "total_table_rows": 250,
+  "checks": {
+    "required_tables_present": true,
+    "foreign_key_shape_valid": true,
+    "stable_ids_present": true,
+    "contains_real_customer_data": false,
+    "contains_secret_material": false,
+    "contains_production_logs": false
+  },
+  "status": "pass"
+}

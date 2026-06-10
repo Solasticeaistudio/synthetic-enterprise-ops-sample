@@ -1,0 +1,17 @@
+deployment_id,service_id,pr_id,environment,status,deployed_at
+deploy_001,svc_ingest,pr_001,production,rolled_back,2026-05-02T14:00:00Z
+deploy_002,svc_notifications,pr_002,staging,succeeded,2026-05-03T14:00:00Z
+deploy_003,svc_admin,pr_003,production,degraded,2026-05-04T14:00:00Z
+deploy_004,svc_reporting,pr_004,staging,succeeded,2026-05-05T14:00:00Z
+deploy_005,svc_api_gateway,pr_005,production,rolled_back,2026-05-06T14:00:00Z
+deploy_006,svc_billing,pr_006,staging,succeeded,2026-05-07T14:00:00Z
+deploy_007,svc_search,pr_007,production,degraded,2026-05-08T14:00:00Z
+deploy_008,svc_audit,pr_008,staging,succeeded,2026-05-09T14:00:00Z
+deploy_009,svc_ingest,pr_009,production,rolled_back,2026-05-10T14:00:00Z
+deploy_010,svc_notifications,pr_010,staging,succeeded,2026-05-11T14:00:00Z
+deploy_011,svc_admin,pr_011,production,degraded,2026-05-12T14:00:00Z
+deploy_012,svc_reporting,pr_012,staging,succeeded,2026-05-13T14:00:00Z
+deploy_013,svc_api_gateway,pr_013,production,rolled_back,2026-05-14T14:00:00Z
+deploy_014,svc_billing,pr_014,staging,succeeded,2026-05-15T14:00:00Z
+deploy_015,svc_search,pr_015,production,degraded,2026-05-16T14:00:00Z
+deploy_016,svc_audit,pr_016,staging,succeeded,2026-05-17T14:00:00Z

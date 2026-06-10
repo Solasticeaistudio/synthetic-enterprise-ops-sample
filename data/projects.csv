@@ -1,0 +1,15 @@
+project_id,project_name,project_type,owner_team_id,linked_account_id,linked_service_id,status,priority,target_end_date
+proj_001,Billing Workflow stabilization for Northstar Retail,incident_followup,team_eng_platform,acct_001,svc_billing,blocked,high,2026-06-05
+proj_002,Enterprise Search stabilization for HelioGrid Energy,roadmap,team_product_data,acct_002,svc_search,completed,critical,2026-06-09
+proj_003,Audit Export stabilization for Cobalt Insurance,renewal_save,team_security,acct_003,svc_audit,active,low,2026-06-13
+proj_004,Connector Ingest stabilization for Riverbend Health,customer_implementation,team_eng_reliability,acct_004,svc_ingest,active,medium,2026-06-17
+proj_005,Notification Router stabilization for Atlas Manufacturing,incident_followup,team_eng_platform,acct_005,svc_notifications,blocked,high,2026-06-21
+proj_006,Admin Console stabilization for Lumen Logistics,roadmap,team_product_data,acct_006,svc_admin,completed,critical,2026-06-25
+proj_007,Reporting Warehouse stabilization for Prairie Bank,renewal_save,team_revenue_ops,acct_007,svc_reporting,active,low,2026-06-29
+proj_008,API Gateway stabilization for Keystone Bio,customer_implementation,team_eng_platform,acct_008,svc_api_gateway,active,medium,2026-07-03
+proj_009,Billing Workflow stabilization for Summit Robotics,incident_followup,team_eng_platform,acct_009,svc_billing,blocked,high,2026-07-07
+proj_010,Enterprise Search stabilization for HarborCloud,roadmap,team_product_data,acct_010,svc_search,completed,critical,2026-07-11
+proj_011,Audit Export stabilization for Meridian Legal,renewal_save,team_security,acct_011,svc_audit,active,low,2026-07-15
+proj_012,Connector Ingest stabilization for Frostline Foods,customer_implementation,team_eng_reliability,acct_012,svc_ingest,active,medium,2026-07-19
+proj_013,Notification Router stabilization for Northstar Retail,incident_followup,team_eng_platform,acct_001,svc_notifications,blocked,high,2026-07-23
+proj_014,Admin Console stabilization for HelioGrid Energy,roadmap,team_product_data,acct_002,svc_admin,completed,critical,2026-07-27

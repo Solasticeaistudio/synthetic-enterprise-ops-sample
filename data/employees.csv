@@ -1,0 +1,31 @@
+employee_id,full_name_synthetic,department,team_id,role_title,manager_id,location,seniority_band,employment_status
+emp_001,Avery Chen,engineering,team_eng_reliability,Engineer,,Denver,senior,active
+emp_002,Maya Patel,support,team_support_enterprise,Manager,,Chicago,staff,active
+emp_003,Jordan Ellis,customer_success,team_success_strategic,Staff Engineer,,Remote-US,director,active
+emp_004,Sam Rivera,product,team_product_data,Director,,Atlanta,mid,active
+emp_005,Taylor Brooks,security,team_security,Principal,,Austin,senior,active
+emp_006,Morgan Lee,sales,team_revenue_ops,Specialist,,Denver,staff,active
+emp_007,Riley Stone,executive,team_executive,Analyst,,Chicago,director,active
+emp_008,Casey Nguyen,engineering,team_eng_platform,Engineer,,Remote-US,mid,active
+emp_009,Jamie Carter,engineering,team_eng_reliability,Manager,emp_001,Atlanta,senior,active
+emp_010,Alex Kim,support,team_support_enterprise,Staff Engineer,emp_002,Austin,staff,active
+emp_011,Priya Shah,customer_success,team_success_strategic,Director,emp_003,Denver,director,active
+emp_012,Drew Collins,product,team_product_data,Principal,emp_004,Chicago,mid,active
+emp_013,Nora Bennett,security,team_security,Specialist,emp_005,Remote-US,senior,active
+emp_014,Evan Brooks,sales,team_revenue_ops,Analyst,emp_006,Atlanta,staff,active
+emp_015,Skyler Hall,executive,team_executive,Engineer,emp_007,Austin,director,active
+emp_016,Quinn Martin,engineering,team_eng_platform,Manager,emp_008,Denver,mid,active
+emp_017,Iris Walker,engineering,team_eng_reliability,Staff Engineer,emp_001,Chicago,senior,active
+emp_018,Noah Singh,support,team_support_enterprise,Director,emp_002,Remote-US,staff,active
+emp_019,Reese Morgan,customer_success,team_success_strategic,Principal,emp_003,Atlanta,director,active
+emp_020,Lena Ortiz,product,team_product_data,Specialist,emp_004,Austin,mid,active
+emp_021,Harper Cole,security,team_security,Analyst,emp_005,Denver,senior,active
+emp_022,Devon Reed,sales,team_revenue_ops,Engineer,emp_006,Chicago,staff,active
+emp_023,Mina Park,executive,team_executive,Manager,emp_007,Remote-US,director,active
+emp_024,Theo James,engineering,team_eng_platform,Staff Engineer,emp_008,Atlanta,mid,active
+emp_025,Remy Adams,engineering,team_eng_reliability,Director,emp_001,Austin,senior,active
+emp_026,Rowan Young,support,team_support_enterprise,Principal,emp_002,Denver,staff,active
+emp_027,Amara Lewis,customer_success,team_success_strategic,Specialist,emp_003,Chicago,director,active
+emp_028,Blake Turner,product,team_product_data,Analyst,emp_004,Remote-US,mid,active
+emp_029,Sage Murphy,security,team_security,Engineer,emp_005,Atlanta,senior,active
+emp_030,Milo Grant,sales,team_revenue_ops,Manager,emp_006,Austin,staff,active

@@ -1,0 +1,21 @@
+pr_id,task_id,service_id,repository,status,risk_level,summary
+pr_001,task_001,svc_ingest,connector-ingest-service,merged,medium,Synthetic change record linked to escalation task.
+pr_002,task_002,svc_notifications,notification-router-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_003,task_003,svc_admin,admin-console-service,open,low,Synthetic change record linked to escalation task.
+pr_004,task_004,svc_reporting,reporting-warehouse-service,merged,medium,Synthetic change record linked to escalation task.
+pr_005,task_005,svc_api_gateway,api-gateway-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_006,task_006,svc_billing,billing-workflow-service,open,low,Synthetic change record linked to escalation task.
+pr_007,task_007,svc_search,enterprise-search-service,merged,medium,Synthetic change record linked to escalation task.
+pr_008,task_008,svc_audit,audit-export-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_009,task_009,svc_ingest,connector-ingest-service,open,low,Synthetic change record linked to escalation task.
+pr_010,task_010,svc_notifications,notification-router-service,merged,medium,Synthetic change record linked to escalation task.
+pr_011,task_011,svc_admin,admin-console-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_012,task_012,svc_reporting,reporting-warehouse-service,open,low,Synthetic change record linked to escalation task.
+pr_013,task_013,svc_api_gateway,api-gateway-service,merged,medium,Synthetic change record linked to escalation task.
+pr_014,task_014,svc_billing,billing-workflow-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_015,task_015,svc_search,enterprise-search-service,open,low,Synthetic change record linked to escalation task.
+pr_016,task_016,svc_audit,audit-export-service,merged,medium,Synthetic change record linked to escalation task.
+pr_017,task_017,svc_ingest,connector-ingest-service,reviewing,high,Synthetic change record linked to escalation task.
+pr_018,task_018,svc_notifications,notification-router-service,open,low,Synthetic change record linked to escalation task.
+pr_019,task_019,svc_admin,admin-console-service,merged,medium,Synthetic change record linked to escalation task.
+pr_020,task_020,svc_reporting,reporting-warehouse-service,reviewing,high,Synthetic change record linked to escalation task.

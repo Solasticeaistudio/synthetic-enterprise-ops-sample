@@ -1,0 +1,9 @@
+service_id,service_name,service_domain,owner_team_id,criticality_tier,customer_visible_flag
+svc_api_gateway,API Gateway,backend,team_eng_platform,critical,True
+svc_billing,Billing Workflow,billing,team_eng_platform,high,True
+svc_search,Enterprise Search,data,team_product_data,high,True
+svc_audit,Audit Export,security,team_security,high,True
+svc_ingest,Connector Ingest,integrations,team_eng_reliability,critical,True
+svc_notifications,Notification Router,app,team_eng_platform,medium,True
+svc_admin,Admin Console,app,team_product_data,medium,True
+svc_reporting,Reporting Warehouse,data,team_revenue_ops,medium,False

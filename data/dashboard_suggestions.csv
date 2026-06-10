@@ -1,0 +1,4 @@
+dashboard_name,primary_tables,question_answered
+Customer Escalation Control Tower,"support_tickets,accounts,incidents,account_health_daily",Which accounts need intervention today?
+Engineering Reliability Load,"jira_tasks,pull_requests,deployments,incidents",Where is engineering pressure creating customer risk?
+Renewal Risk Evidence Chain,"accounts,account_health_daily,support_tickets,projects",Why is an account moving into renewal risk?

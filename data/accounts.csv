@@ -1,0 +1,13 @@
+account_id,account_name_synthetic,industry,segment,arr_band,renewal_quarter,success_owner_id
+acct_001,Northstar Retail,energy,enterprise,250k_500k,2026-Q1,emp_010
+acct_002,HelioGrid Energy,insurance,strategic,500k_1m,2026-Q2,emp_011
+acct_003,Cobalt Insurance,healthcare,mid_market,1m_plus,2026-Q3,emp_012
+acct_004,Riverbend Health,manufacturing,enterprise,100k_250k,2026-Q4,emp_013
+acct_005,Atlas Manufacturing,logistics,strategic,250k_500k,2026-Q1,emp_014
+acct_006,Lumen Logistics,retail,mid_market,500k_1m,2026-Q2,emp_015
+acct_007,Prairie Bank,energy,enterprise,1m_plus,2026-Q3,emp_016
+acct_008,Keystone Bio,insurance,strategic,100k_250k,2026-Q4,emp_017
+acct_009,Summit Robotics,healthcare,mid_market,250k_500k,2026-Q1,emp_018
+acct_010,HarborCloud,manufacturing,enterprise,500k_1m,2026-Q2,emp_019
+acct_011,Meridian Legal,logistics,strategic,1m_plus,2026-Q3,emp_020
+acct_012,Frostline Foods,retail,mid_market,100k_250k,2026-Q4,emp_021

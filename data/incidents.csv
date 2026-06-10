@@ -1,0 +1,9 @@
+incident_id,service_id,account_id,ticket_id,severity,status,started_at,customer_visible_flag,postmortem_required
+inc_001,svc_ingest,acct_003,ticket_001,sev2,resolved,2026-05-05T09:30:00Z,True,False
+inc_002,svc_notifications,acct_005,ticket_002,sev1,monitoring,2026-05-06T09:30:00Z,True,True
+inc_003,svc_admin,acct_007,ticket_003,sev2,mitigated,2026-05-07T09:30:00Z,True,False
+inc_004,svc_reporting,acct_009,ticket_004,sev3,resolved,2026-05-08T09:30:00Z,True,True
+inc_005,svc_api_gateway,acct_011,ticket_005,sev2,monitoring,2026-05-09T09:30:00Z,True,False
+inc_006,svc_billing,acct_001,ticket_006,sev1,mitigated,2026-05-10T09:30:00Z,True,True
+inc_007,svc_search,acct_003,ticket_007,sev2,resolved,2026-05-11T09:30:00Z,True,False
+inc_008,svc_audit,acct_005,ticket_008,sev3,monitoring,2026-05-12T09:30:00Z,True,True

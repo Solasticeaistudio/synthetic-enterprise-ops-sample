@@ -1,0 +1,9 @@
+team_id,team_name,department,cost_center,primary_system
+team_eng_platform,Platform Engineering,engineering,ENG-100,jira
+team_eng_reliability,Reliability Engineering,engineering,ENG-220,jira
+team_support_enterprise,Enterprise Support,support,SUP-410,service_now
+team_success_strategic,Strategic Customer Success,customer_success,CS-300,salesforce
+team_product_data,Data Product,product,PRD-140,linear
+team_security,Security Operations,security,SEC-090,service_now
+team_revenue_ops,Revenue Operations,sales,REV-510,salesforce
+team_executive,Executive Staff,executive,EXEC-001,slack
